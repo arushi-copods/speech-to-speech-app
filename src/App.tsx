@@ -10,6 +10,7 @@ import { useAudioLevel } from './useAudioLevel'
 
 // Extend Three.js with KTX2Loader
 extend({ KTX2Loader })
+//comment check
 
 function App() {
   const [isListening, setIsListening] = useState(false)
